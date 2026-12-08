@@ -1,6 +1,6 @@
 # 💱 yConverter Alfred Workflow
 
-> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
 
 - 💚 `cc 2 usdt try` to convert `2 USDT` to `TRY` value
 - 🎉 Complex queries like `2 TRY PHP` is working now!
